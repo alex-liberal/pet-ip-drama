@@ -1,0 +1,4 @@
+id,mode,start,end,source,edit,extra,action,stop,sound
+K01,I2VA,KF01,-,-,3,1.5,单人回头,望向右侧,同期对白
+K02,FL2VA,KF02a,KF02b,-,2,2,开盖,盒内空,搭扣声
+K03,Ref2VA,-,-,voiceA+portraitA,4,1.5,抬眼,轻声回答,同期对白
