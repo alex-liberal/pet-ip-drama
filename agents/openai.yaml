@@ -1,4 +1,4 @@
 interface:
   display_name: "宠物ip 短剧"
-  short_description: "创作拟人宠物短剧，设计表演与分镜，检查 H3 原生音画并逐镜交付"
+  short_description: "设计宠物短剧的故事反转、动物表演与特写，检查 H3 音画、跨集连续性和发布反馈"
   default_prompt: "使用 $pet-ip-drama 按当前项目档案设计一集拟人宠物短剧，先交剧本、分镜和选帧计划。"
